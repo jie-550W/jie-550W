@@ -112,9 +112,12 @@ cursor = (
 )
 
 # ---------------------------------------------------------------- cat
+# 所有行统一按固定单元格宽度逐字符定位：
+# 若整行交给 <text> 自然排版（Consolas 20px 实际步进约 11px），会与逐字符 12px 定位的
+# 脸部行产生累积偏差，导致猫脸错位。逐字符定位后列号在所有行间严格对齐。
 CAT_X = 560
-CAT_FS = 20
 CAT_CW = 12
+CAT_FS = 20
 CAT_LH = 25
 CAT_Y0 = 80
 
@@ -129,17 +132,12 @@ row_text = [
 cat_el = []
 for i, row in enumerate(row_text):
     y = CAT_Y0 + i * CAT_LH
-    if i == 1:
-        # eyes in amber, braces in blue
-        for ci, ch in enumerate(row):
-            if ch == " ":
-                continue
-            color = EYE if ch in "o." else CAT
-            cat_el.append('<text x="%s" y="%s" fill="%s">%s</text>'
-                          % (f(CAT_X + ci * CAT_CW), f(y), color, esc(ch)))
-    else:
+    for ci, ch in enumerate(row):
+        if ch == " ":
+            continue
+        color = EYE if (i == 1 and ch in "o.") else CAT
         cat_el.append('<text x="%s" y="%s" fill="%s">%s</text>'
-                      % (f(CAT_X), f(y), CAT, esc(row)))
+                      % (f(CAT_X + ci * CAT_CW), f(y), color, esc(ch)))
 cat_svg = "\n    ".join(cat_el)
 
 # tail: characters, swaying
