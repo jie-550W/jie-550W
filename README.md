@@ -5,6 +5,8 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&center=true&vCenter=true&width=680&lines=Software+Engineering+Student+%7C+AI+Application+Developer;AI+%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91+%C2%B7+%E5%90%8E%E7%AB%AF%E5%B7%A5%E7%A8%8B+%C2%B7+%E6%8A%8A%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8E%A5%E8%BF%9B%E7%9C%9F%E5%AE%9E%E4%B8%9A%E5%8A%A1" alt="Typing SVG" />
 
+<img src="assets/typing-cat.svg" alt="An ASCII cat typing Python code in an infinite loop" width="720" />
+
 [![Email](https://img.shields.io/badge/Email-1708420870%40qq.com-2ea44f?style=flat-square&logo=maildotru&logoColor=white)](mailto:1708420870@qq.com)
 [![GitHub](https://img.shields.io/badge/GitHub-1708420870-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/1708420870)
 
