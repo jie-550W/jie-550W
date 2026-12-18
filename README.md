@@ -1,14 +1,14 @@
 <div align="center">
 
-# Hi, I'm Jie-Ming 👋
-### 你好，我是 Jie-Ming
+# Hi, I'm jie-550W 👋
+### 你好，我是 jie-550W
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&center=true&vCenter=true&width=680&lines=Software+Engineering+Student+%7C+AI+Application+Developer;AI+%E5%BA%94%E7%94%A8%E5%BC%80%E5%8F%91+%C2%B7+%E5%90%8E%E7%AB%AF%E5%B7%A5%E7%A8%8B+%C2%B7+%E6%8A%8A%E5%A4%A7%E6%A8%A1%E5%9E%8B%E6%8E%A5%E8%BF%9B%E7%9C%9F%E5%AE%9E%E4%B8%9A%E5%8A%A1" alt="Typing SVG" />
 
 <img src="assets/typing-cat.svg" alt="An ASCII cat typing Python code in an infinite loop" width="720" />
 
-[![Email](https://img.shields.io/badge/Email-1708420870%40qq.com-2ea44f?style=flat-square&logo=maildotru&logoColor=white)](mailto:1708420870@qq.com)
-[![GitHub](https://img.shields.io/badge/GitHub-1708420870-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/1708420870)
+[![Email](https://img.shields.io/badge/Email-218108806%2Bjie--550W%40users.noreply.github.com-2ea44f?style=flat-square&logo=maildotru&logoColor=white)](mailto:218108806+jie-550W@users.noreply.github.com)
+[![GitHub](https://img.shields.io/badge/GitHub-jie--550W-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/jie-550W)
 
 </div>
 
@@ -51,7 +51,7 @@
 
 ## 🚀 Featured Project / 精选项目
 
-### [bank-ai-workbench](https://github.com/1708420870/bank-ai-workbench) · 银行客服 AI 工作台
+### [bank-ai-workbench](https://github.com/jie-550W/bank-ai-workbench) · 银行客服 AI 工作台
 
 > **EN** — An AI workbench for bank customer-service staff. The core problem is not "building a chatbot", but **moving data safely across an untrusted trust boundary**: raw customer data stays in the intranet, only tokenized abstract intent leaves the zone, and returned suggestions are restored only after being adjudicated by an intranet rule engine.
 
@@ -66,17 +66,17 @@
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=1708420870&show_icons=true&hide_rank=true&hide_border=true&theme=tokyonight&count_private=true" alt="GitHub stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=1708420870&layout=compact&hide_border=true&theme=tokyonight&langs_count=6" alt="Top languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=jie-550W&show_icons=true&hide_rank=true&hide_border=true&theme=tokyonight&count_private=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jie-550W&layout=compact&hide_border=true&theme=tokyonight&langs_count=6" alt="Top languages" />
 
 </div>
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/1708420870/1708420870/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/1708420870/1708420870/output/snake.svg" />
-  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/1708420870/1708420870/output/snake.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jie-550W/jie-550W/output/snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jie-550W/jie-550W/output/snake.svg" />
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/jie-550W/jie-550W/output/snake.svg" />
 </picture>
 
 </div>
